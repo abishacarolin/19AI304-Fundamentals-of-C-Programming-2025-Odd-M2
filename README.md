@@ -231,7 +231,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
-  Stop
+  Stop 
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
